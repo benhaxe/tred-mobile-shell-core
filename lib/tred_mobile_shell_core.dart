@@ -14,6 +14,11 @@ export 'package:tred_mobile_shell_core/core/device/device_info_service.dart';
 
 // Interfaces
 export 'package:tred_mobile_shell_core/interfaces/shell_module.dart';
+export 'package:tred_mobile_shell_core/interfaces/micro_app.dart';
 
 // Manager
 export 'package:tred_mobile_shell_core/manager/module_manager.dart';
+export 'package:tred_mobile_shell_core/manager/micro_app_host.dart';
+
+// Widgets
+export 'package:tred_mobile_shell_core/widgets/micro_app_scope.dart';

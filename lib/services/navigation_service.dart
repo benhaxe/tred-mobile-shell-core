@@ -29,7 +29,7 @@ class NavigationService {
   }
 
   void pop<T extends Object?>([T? result]) {
-    router.popForced<T>(result);
+    router.pop<T>(result);
   }
 
   Future<bool> maybePop<T extends Object?>([T? result]) {
